@@ -58,12 +58,12 @@ fn main() {
 ## `> stats`
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=evilork&show_icons=true&theme=radical&bg_color=0d1117&title_color=00C9A7&icon_color=FF6B9D&text_color=c9d1d9&border_color=FF6B9D&border_radius=15"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evilork&layout=compact&theme=radical&bg_color=0d1117&title_color=00C9A7&text_color=c9d1d9&border_color=FF6B9D&border_radius=15&langs_count=8"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Muravyov&show_icons=true&theme=radical&bg_color=0d1117&title_color=00C9A7&icon_color=FF6B9D&text_color=c9d1d9&border_color=FF6B9D&border_radius=15"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muravyov&layout=compact&theme=radical&bg_color=0d1117&title_color=00C9A7&text_color=c9d1d9&border_color=FF6B9D&border_radius=15&langs_count=8"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=evilork&theme=radical&background=0d1117&ring=FF6B9D&fire=FF6B9D&currStreakLabel=00C9A7&border=FF6B9D&border_radius=15" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muravyov&theme=radical&background=0d1117&ring=FF6B9D&fire=FF6B9D&currStreakLabel=00C9A7&border=FF6B9D&border_radius=15" alt="GitHub Streak"/>
 </div>
 
 <!-- Projects -->
@@ -73,8 +73,8 @@ fn main() {
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| ⭐ [**RickStar Bot**](https://github.com/Muravyov/rickstar-bot) | Telegram casino & Stars marketplace | `Python` `aiogram` `PostgreSQL` |
 | 🚀 **HFT Trading System** | High-frequency arbitrage bot | `Rust` `WebSocket` `Tokio` |
-| 🤖 **Telegram Bots** | Payment systems & automation | `Python` `aiogram` `PostgreSQL` |
 | 📊 **Polymarket Arbitrage** | Binary markets scanner | `Rust` `REST API` |
 
 </div>
@@ -83,7 +83,7 @@ fn main() {
 ## `> activity`
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=evilork&bg_color=0d1117&color=00C9A7&line=FF6B9D&point=ffffff&area=true&area_color=FF6B9D&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Muravyov&bg_color=0d1117&color=00C9A7&line=FF6B9D&point=ffffff&area=true&area_color=FF6B9D&hide_border=true" width="100%"/>
 </div>
 
 <!-- Snake Animation -->
@@ -99,13 +99,17 @@ fn main() {
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/evilork)
-[![Email](https://img.shields.io/badge/Email-FF6B9D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/pokemonikas)
+[![Email](https://img.shields.io/badge/Email-FF6B9D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexej.muravyov@gmail.com)
 
 </div>
 
 <!-- Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,50:845EC2,100:FF6B9D&height=120&section=footer" width="100%"/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Muravyov&color=FF6B9D&style=for-the-badge&label=PROFILE+VIEWS"/>
+</div>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=evilork&color=FF6B9D&style=for-the-badge&label=PROFILE+VIEWS"/>
