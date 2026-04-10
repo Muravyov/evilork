@@ -37,15 +37,6 @@ fn main() {
 
 ---
 
-### Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=evilork&show_icons=true&theme=github_dark&bg_color=00000000&hide_border=true&icon_color=58a6ff&title_color=58a6ff&text_color=adbac7&ring_color=58a6ff"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evilork&layout=compact&theme=github_dark&bg_color=00000000&hide_border=true&title_color=58a6ff&text_color=adbac7&langs_count=6"/>
-</div>
-
----
-
 ### 🐍
 
 <picture>
